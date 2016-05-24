@@ -120,19 +120,17 @@ f.setBoost(4.0f);
   - http://librarians.tistory.com/133
 
 ```
-
-Field.Index.ANALYZED ( Before Lucene 4.0 ) -> TextField  ( After Lucene 4.0 )
+Field.Index.ANALYZED (Before Lucene 4.0) -> TextField (After Lucene 4.0)
 
 : 필드에 지정된 텍스트를 분석기에 넘겨 일련의 토큰을 뽑아내 각 토큰을 검색할 수 있게 한다.
 일반적인 텍스트 필드에 사용하기 좋다. ( e.g. 본문, 제목, 요약 등 )
 
-
-Field.Index.NOT_ANALYZED ( Before Lucene 4.0 ) -> StringField  ( After Lucene 4.0 )
+Field.Index.NOT_ANALYZED (Before Lucene 4.0) -> StringField (After Lucene 4.0)
 
 : 필드에 지정된 텍스트를 검색하게 역파일 색인에 추가하긴 하지만, 분석기로 텍스트를 처리하지 않는다.
 즉, 텍스트 전체를 통째로 하나의 토큰으로 간주해 색인에 넣는다.
 
-Field.Index.NO ( Before Lucene 4.0 ) -> StoredField  ( After Lucene 4.0 )
+Field.Index.NO (Before Lucene 4.0) -> StoredField  (After Lucene 4.0)
 
 : 해당 필드에 저장한 본문 텍스트는 색인하지 않는다.
 
