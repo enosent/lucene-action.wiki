@@ -50,6 +50,7 @@
 
 ##### > 색인 문서 수정은 어떻게?
   * 문서 내부의 특정 필드만 변경하고자 하는 필요성이 많지만, 루씬에서는 업데이트 기능을 지원하지 않는다 다만 기존해당 문서를 삭제 후 추가 하는 방법으로 기존데이터를 변경한다.
+  * DocumentWriterPerThread.class 를 보면 updateDocument 시 새로 docuement를 등록 후 deleteDocID(docState.docID); 수행하는 것으로 보임
 
 ##### > 필드의 텍스트 길이가 충분히 길지 않다면 압축 효과가 거의 없다
 
