@@ -57,3 +57,9 @@
 ##### > 다중 값 필드 ( solr vs lucene ) 차이점? Solr 에서는 오류가 발생하던데 ..
   * schema.xml 에 보면 multiValued 설정인 경우 다중 값 필드 허용
   * multiValued – If true, indicates that a single document might contain multiple values for this field type. (Optional)
+
+## 기타
+
+##### > 색인 파일 생성 옵션?
+  * IndexWriterConfig :: setOpenMode()
+  * OpenMode { CREATE, APPEND, CREATE_OR_APPEND } 값이 존재 ( Default : CREATE_OR_APPEND )
